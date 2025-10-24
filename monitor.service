@@ -1,0 +1,8 @@
+[Unit]
+Description=Process Test Monitor
+After=nework.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/monitoring_test.sh

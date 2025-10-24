@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Process Monitor every minute
+Requires=monitor.service
+
+[Timer]
+OnCalendar=*:*:0/1
+OnBootSec=30
+
+[Install]
+WantedBy=timers.target
